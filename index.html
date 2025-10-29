@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trello Kanban Board Clone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h1>📋 Kanban Board</h1>
+            <button class="btn-add-column" id="addColumnBtn">+ Добавить колонку</button>
+        </header>
+
+        <div class="board-container" id="boardContainer">
+            <!-- Колонки будут добавлены динамически -->
+        </div>
+    </div>
+
+    <!-- Модальное окно для создания/редактирования карточки -->
+    <div class="modal" id="cardModal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">&times;</span>
+            <h2 id="modalTitle">Новая карточка</h2>
+            <form id="cardForm">
+                <div class="form-group">
+                    <label for="cardTitle">Название:</label>
+                    <input type="text" id="cardTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="cardDescription">Описание:</label>
+                    <textarea id="cardDescription" rows="4"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Сохранить</button>
+                    <button type="button" class="btn-secondary" id="cancelBtn">Отмена</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Модальное окно для создания колонки -->
+    <div class="modal" id="columnModal">
+        <div class="modal-content">
+            <span class="close" id="closeColumnModal">&times;</span>
+            <h2>Новая колонка</h2>
+            <form id="columnForm">
+                <div class="form-group">
+                    <label for="columnTitle">Название колонки:</label>
+                    <input type="text" id="columnTitle" required>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Создать</button>
+                    <button type="button" class="btn-secondary" id="cancelColumnBtn">Отмена</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script type="module" src="src/js/main.js"></script>
+</body>
+</html>
+

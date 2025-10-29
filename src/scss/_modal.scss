@@ -1,0 +1,14 @@
+@use 'variables' as *;
+
+.modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,.5); backdrop-filter: blur(4px); animation: fadeIn .2s ease; }
+.modal.show { display: flex; justify-content: center; align-items: center; }
+.modal-content { background: white; padding: 30px; border-radius: $radius-md; width: 90%; max-width: 500px; box-shadow: $shadow-lg; animation: slideIn .3s ease; position: relative; }
+.close { position: absolute; right: 20px; top: 20px; font-size: 28px; font-weight: bold; color: #aaa; cursor: pointer; transition: color .2s ease; &:hover { color: #333; } }
+.modal-content h2 { margin-bottom: 20px; color: $color-title; }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; color: $color-title; font-weight: 500; }
+.form-group input, .form-group textarea { width: 100%; padding: 12px; border: 2px solid #e0e0e0; border-radius: $radius-sm; font-size: 14px; font-family: inherit; transition: border-color .2s ease; }
+.form-group input:focus, .form-group textarea:focus { outline: none; border-color: $color-primary; }
+.form-actions { display: flex; gap: 10px; justify-content: flex-end; }
+
+

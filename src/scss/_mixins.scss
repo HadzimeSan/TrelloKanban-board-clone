@@ -1,0 +1,14 @@
+@use 'variables' as *;
+
+@mixin btn() {
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: $radius-sm;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all .2s ease;
+}
+
+

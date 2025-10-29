@@ -1,0 +1,16 @@
+{
+  "name": "trello-kanban-board-clone",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "sass:build": "sass src/scss/main.scss styles.css --no-source-map --style=expanded",
+    "sass:watch": "sass --watch src/scss/main.scss:styles.css --style=expanded",
+    "dev": "live-server --port=5173 --entry-file=index.html --open=index.html"
+  },
+  "devDependencies": {
+    "sass": "^1.80.0",
+    "live-server": "^1.2.2"
+  }
+}
+
+

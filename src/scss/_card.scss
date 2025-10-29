@@ -1,0 +1,23 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.card {
+    background: white;
+    border-radius: $radius-sm;
+    padding: 15px;
+    margin-bottom: 12px;
+    cursor: grab;
+    box-shadow: $shadow-sm;
+    transition: all .2s ease;
+    border-left: 4px solid $color-primary;
+    &:hover { box-shadow: 0 4px 8px rgba(0,0,0,.15); transform: translateX(4px); }
+}
+
+.card.dragging { opacity: .5; cursor: grabbing; transform: rotate(3deg); }
+.card-title { font-weight: 600; margin-bottom: 8px; color: $color-title; font-size: 16px; }
+.card-description { color: $color-muted; font-size: 14px; line-height: 1.4; margin-bottom: 10px; }
+.card-actions { display: flex; gap: 8px; margin-top: 10px; }
+.btn-edit { @include btn(); background: #3498db; font-size: 12px; padding: 6px 12px; &:hover { background: #2980b9; } }
+.btn-delete { @include btn(); background: $color-danger; font-size: 12px; padding: 6px 12px; &:hover { background: $color-danger-hover; } }
+
+
